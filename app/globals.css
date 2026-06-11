@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+
+  /* Tema escuro festivo com acento roxo */
+  --color-bg: #120f24;
+  --color-card: #1c1838;
+  --color-accent: #8b5cf6; /* roxo */
+}
+
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body {
+  min-height: 100dvh;
+  color: #efeafc;
+  background:
+    radial-gradient(70% 50% at 50% 0%, #2a1f55 0%, transparent 60%),
+    var(--color-bg);
+  background-attachment: fixed;
+}
+
+::selection {
+  background: #8b5cf6;
+  color: #120f24;
+}
